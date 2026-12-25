@@ -9,7 +9,7 @@ export default function CurrentPositions() {
     <section id="now" className="relative mx-auto max-w-7xl px-6 py-16 sm:py-24">
       <SectionHeading eyebrow="Currently" title="What I Do Now" />
 
-      <div className="grid gap-6 md:grid-cols-2">
+      <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
         {currentPositions.map((pos, i) => (
           <Reveal key={pos.org} delay={i * 0.12} className="h-full">
             <TiltCard className="h-full rounded-2xl border border-copper/30 bg-bg-soft/60 p-7 hover:border-copper hover:glow-copper-strong">

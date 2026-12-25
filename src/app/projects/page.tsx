@@ -6,9 +6,9 @@ import Reveal from "@/components/Reveal";
 import Footer from "@/components/Footer";
 import ScrollToTop from "@/components/ScrollToTop";
 
-const title = "Projects - Ahmed Raza";
+const title = "Projects by Ahmed Raza (irazaahmed), AI & SEO Expert";
 const description =
-  "Every project built by Ahmed Raza: AI systems, multilingual translation platforms, e-commerce, dashboards, and web apps, each with a live deployment and open source code on GitHub.";
+  "Projects by Ahmed Raza (irazaahmed): Agentic AI systems, Local SEO websites, SEO and AEO work, translation platforms, e-commerce, and web apps, with live deployments.";
 
 export const metadata: Metadata = {
   title,
@@ -51,9 +51,9 @@ export default function ProjectsPage() {
             </span>
           </div>
           <p className="mt-4 max-w-2xl text-muted">
-            Everything I&apos;ve built across AI systems, translation platforms,
-            e-commerce, and the web. Each project ships with a live deployment
-            and public source code, see them running for yourself.
+            Work by Ahmed Raza across Agentic AI systems, SEO and Local SEO
+            websites, translation platforms, e-commerce, and the web. Open a
+            live deployment to see each project running.
           </p>
         </Reveal>
 

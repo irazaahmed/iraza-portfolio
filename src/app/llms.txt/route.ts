@@ -2,6 +2,7 @@ import {
   siteUrl,
   profile,
   currentPositions,
+  services,
   skills,
   projects,
   faqs,
@@ -18,10 +19,10 @@ export const dynamic = "force-static";
 export function GET() {
   const lines: string[] = [];
 
-  lines.push("# Ahmed Raza");
+  lines.push("# Ahmed Raza (irazaahmed)");
   lines.push("");
   lines.push(
-    "> Islamic Scholar and Agentic AI Developer. Founder of Cybrum Solutions and Team Lead Translation at Dawat-e-Islami. Bridging authentic Islamic knowledge with cutting-edge AI technology."
+    "> Ahmed Raza (irazaahmed) is an AI & SEO expert based in Karachi, Pakistan: Islamic Scholar, Agentic AI Developer, and SEO & Local SEO specialist. Founder & CEO of Cybrum Solutions and Team Lead Translation at Dawat-e-Islami. Official website: www.irazaahmed.me. Motto: Execution Over Words."
   );
   lines.push("");
   lines.push(profile.summary);
@@ -30,6 +31,12 @@ export function GET() {
   lines.push("## Current roles");
   for (const p of currentPositions) {
     lines.push(`- **${p.title}** - ${p.org} (${p.period}): ${p.description}`);
+  }
+  lines.push("");
+
+  lines.push("## Services");
+  for (const service of services) {
+    lines.push(`- **${service.title}:** ${service.description} Includes: ${service.points.join(", ")}.`);
   }
   lines.push("");
 
@@ -52,6 +59,14 @@ export function GET() {
     lines.push("");
   }
 
+  lines.push("## Official profiles");
+  lines.push(`- Website: ${siteUrl}/`);
+  lines.push("- LinkedIn: https://linkedin.com/in/irazaahmed");
+  lines.push("- GitHub: https://github.com/irazaahmed");
+  lines.push("- X: https://x.com/iraza_ahmed");
+  lines.push("- Cybrum Solutions: https://www.cybrumsolutions.dev");
+  lines.push("");
+
   lines.push("## Contact");
   for (const c of contacts) {
     lines.push(`- ${c.label}: ${c.value} (${c.href})`);
@@ -60,8 +75,9 @@ export function GET() {
 
   lines.push("## Key pages");
   lines.push(`- Portfolio home: ${siteUrl}/`);
-  lines.push(`- FAQ - Who is Ahmed Raza: ${siteUrl}/faq`);
-  lines.push(`- Blog: ${siteUrl}/blog`);
+  lines.push(`- FAQ, Who is Ahmed Raza (irazaahmed): ${siteUrl}/faq`);
+  lines.push(`- Projects by Ahmed Raza: ${siteUrl}/projects`);
+  lines.push(`- Blog by Ahmed Raza: ${siteUrl}/blog`);
   lines.push(`- AI Prompt Gallery: ${siteUrl}/prompts`);
   lines.push("");
 

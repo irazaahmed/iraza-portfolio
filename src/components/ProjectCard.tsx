@@ -42,6 +42,7 @@ export default function ProjectCard({ project }: { project: Project }) {
             Live Site
           </a>
         )}
+        {project.github && (
         <a
           href={project.github}
           target="_blank"
@@ -51,6 +52,7 @@ export default function ProjectCard({ project }: { project: Project }) {
           <FaGithub size={15} />
           GitHub
         </a>
+        )}
       </div>
     </TiltCard>
   );

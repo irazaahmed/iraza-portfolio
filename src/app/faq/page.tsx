@@ -5,9 +5,9 @@ import Reveal from "@/components/Reveal";
 import Footer from "@/components/Footer";
 import ScrollToTop from "@/components/ScrollToTop";
 
-const title = "FAQ - Who is Ahmed Raza? | Agentic AI Developer";
+const title = "Who is Ahmed Raza (irazaahmed)? AI & SEO Expert FAQ";
 const description =
-  "Answers to common questions about Ahmed Raza - Islamic Scholar, Agentic AI Developer, Founder of Cybrum Solutions, and Team Lead Translation at Dawat-e-Islami.";
+  "Who is Ahmed Raza (irazaahmed)? Answers about the AI & SEO expert, Islamic Scholar, Agentic AI Developer, SEO & Local SEO specialist, and Founder of Cybrum Solutions.";
 
 export const metadata: Metadata = {
   title,
@@ -51,12 +51,13 @@ export default function FaqPage() {
             Frequently Asked Questions
           </p>
           <h1 className="text-3xl font-bold tracking-tight text-fg sm:text-5xl">
-            About Ahmed Raza
+            Who is Ahmed Raza (irazaahmed)?
           </h1>
           <p className="mt-4 max-w-2xl text-muted">
-            Quick answers about Ahmed Raza - Islamic Scholar, Agentic AI
-            Engineer, Founder of Cybrum Solutions, and Team Lead Translation at
-            Dawat-e-Islami.
+            Quick answers about Ahmed Raza, the AI &amp; SEO expert known
+            online as irazaahmed: Islamic Scholar, Agentic AI Developer,
+            SEO &amp; Local SEO specialist, Founder of Cybrum Solutions, and
+            Team Lead Translation at Dawat-e-Islami.
           </p>
         </Reveal>
 

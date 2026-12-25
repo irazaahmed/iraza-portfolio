@@ -6,7 +6,7 @@ import Reveal from "@/components/Reveal";
 import Footer from "@/components/Footer";
 import ScrollToTop from "@/components/ScrollToTop";
 
-const title = "Prompt Gallery - Ahmed Raza";
+const title = "AI Prompt Gallery by Ahmed Raza (irazaahmed)";
 const description =
   "AI-generated results by Ahmed Raza with the exact prompts behind them. Browse the gallery and copy any prompt to try it yourself - premium AI prompts shared free of cost.";
 

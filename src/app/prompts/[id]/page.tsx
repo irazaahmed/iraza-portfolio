@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowLeft } from "lucide-react";
@@ -79,10 +80,12 @@ export default async function PromptDetailPage({
           <div className="mt-6 grid gap-8 lg:grid-cols-[1fr_1fr] lg:items-start">
             {/* Left - image */}
             <div className="overflow-hidden rounded-2xl border border-border bg-black">
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img
+              <Image
                 src={prompt.image}
-                alt={prompt.title}
+                alt={`${prompt.title}, AI prompt result by Ahmed Raza (irazaahmed)`}
+                width={1200}
+                height={1500}
+                sizes="(max-width: 1024px) 100vw, 50vw"
                 className="h-auto w-full object-contain"
               />
             </div>

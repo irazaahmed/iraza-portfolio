@@ -1,13 +1,14 @@
-# Ahmed Raza - Portfolio
+# Ahmed Raza (irazaahmed), AI & SEO Expert
 
-> **Bridging authentic Islamic knowledge with cutting-edge AI technology.**
+> **Islamic Scholar, Agentic AI Developer, and SEO & Local SEO expert. Execution Over Words.**
 
 🔗 **Live site:** [www.irazaahmed.me](https://www.irazaahmed.me)
 
-A personal portfolio for **Ahmed Raza** - Islamic Scholar, Team Lead Translation
-at Dawat-e-Islami, Founder & Agentic AI Developer at Cybrum Solutions, and Full
-Stack Developer. The site brings together two worlds that rarely meet: 8+ years
-of experience as an Islamic Scholar and hands-on work in modern AI engineering.
+The official website of **Ahmed Raza (irazaahmed)**, an AI & SEO expert based
+in Karachi, Pakistan. Three pillars: Islamic Scholar with 8+ years of
+experience as an Asst. Shariah Advisor, Agentic AI Developer and Founder & CEO
+of Cybrum Solutions, and SEO & Local SEO specialist. Ahmed Raza is also Team
+Lead Translation at Dawat-e-Islami.
 
 ---
 
@@ -16,20 +17,21 @@ of experience as an Islamic Scholar and hands-on work in modern AI engineering.
 ### 🏠 Home
 A premium dark-tech landing page with a copper-orange accent and a subtle
 animated grid. The hero introduces Ahmed Raza with a typewriter effect that
-rotates through his roles - *Islamic Scholar, Team Lead Translation, Agentic
-AI Engineer, Full Stack Developer.*
+rotates through his roles - *Islamic Scholar, Agentic AI Developer, SEO &
+Local SEO Expert, Team Lead Translation.*
 
 ### 👤 About
 A clear, honest introduction - who Ahmed Raza is, what he's spent the last
 decade doing, and how his background as an Islamic Scholar informs the way he
 builds AI systems today. Three quick-glance highlight cards summarise his
-identity: **8+ years as Islamic Scholar**, **Agentic AI engineer**, and **33-language Translation Lead**.
+identity: **8+ years as Islamic Scholar**, **Agentic AI Developer**, and **SEO + AEO + GEO**.
 
 ### 💼 What I Do Now
-The two current positions front-and-centre:
+The three current positions front-and-centre:
 
 - **Team Lead Translation @ Dawat-e-Islami's Translation Department (شعبہ تراجم)** (Jan 2026 → Present) - leading a 33-language Quranic content translation pipeline.
 - **Founder & Agentic AI Developer @ Cybrum Solutions** (Nov 2025 → Present) - building AI automation, WhatsApp chatbots, CRM workflows, and multi-agent systems for Islamic publishers, schools, and SMEs.
+- **SEO & Local SEO Specialist** (SEBTIAN, iSkills SEBT NEXT) - Local SEO sites, technical SEO, AEO, and GEO, including Willamette Tree Co, Orvessira, MyRandomObject, and AskSEO.
 
 ### 🕰️ Experience Timeline
 A vertical timeline covering 11+ years of work across Shariah advisory,
@@ -104,10 +106,10 @@ The site is fully responsive from a 320px phone screen all the way up to
 ultra-wide monitors. The AI chat adapts gracefully when the mobile keyboard
 opens - no overlap, no clipped buttons.
 
-### ⚡ Fast & SEO-Ready
-- Lightning-fast load times via Vercel's global edge network
-- Built-in search-engine optimisation (sitemap, social-card image, structured data)
-- Indexed on Google for **Ahmed Raza**, **Ahmed Raza AI**, **Ahmed Raza Agentic AI Developer**
+### ⚡ Fast, SEO, AEO and GEO Ready
+- Static pages on Vercel, AVIF and WebP images, lazy loaded chat and 3D hero
+- Entity structured data (Person, WebSite, ProfilePage, FAQPage), sitemap, robots with AI crawlers welcomed, and llms.txt
+- Built to be found for **Ahmed Raza AI & SEO expert**, **Ahmed Raza AI**, **Ahmed Raza SEO expert**, **Ahmed Raza Local SEO**, and **irazaahmed**
 
 ### ♿ Accessible by Default
 Keyboard navigation, visible focus rings, a "Skip to content" link, and full
@@ -126,6 +128,7 @@ message away:
 | 📧 **Email** | [hafizahmedraza12345@gmail.com](mailto:hafizahmedraza12345@gmail.com) |
 | 💼 **LinkedIn** | [linkedin.com/in/irazaahmed](https://linkedin.com/in/irazaahmed) |
 | 🐙 **GitHub** | [github.com/irazaahmed](https://github.com/irazaahmed) |
+| 𝕏 **X** | [x.com/iraza_ahmed](https://x.com/iraza_ahmed) |
 
 ---
 

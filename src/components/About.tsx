@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { Cpu, Languages, ScrollText, ArrowUpRight } from "lucide-react";
+import { Cpu, Search, ScrollText, ArrowUpRight } from "lucide-react";
 import { highlights, profile } from "@/data/portfolio";
 import Reveal from "./Reveal";
 import SectionHeading from "./SectionHeading";
@@ -9,7 +9,7 @@ import TiltCard from "./TiltCard";
 const iconMap = {
   scroll: ScrollText,
   cpu: Cpu,
-  languages: Languages,
+  search: Search,
 } as const;
 
 export default function About() {
@@ -25,10 +25,10 @@ export default function About() {
             <div className="relative overflow-hidden rounded-2xl border border-border">
               <Image
                 src={profile.photo}
-                alt={`${profile.name} portrait`}
+                alt={`${profile.name} (irazaahmed), Islamic Scholar, Agentic AI Developer, and SEO & Local SEO expert`}
                 width={480}
                 height={560}
-                priority
+                sizes="(max-width: 768px) 90vw, 384px"
                 className="h-auto w-full object-cover transition-transform duration-500 group-hover:scale-105"
               />
             </div>

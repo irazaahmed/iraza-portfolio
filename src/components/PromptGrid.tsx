@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { prompts as PROMPTS } from "@/data/portfolio";
@@ -26,12 +27,12 @@ export default function PromptGrid() {
           >
             {/* Image - fixed 4:5 frame, cropped to fill so all cards match */}
             <div className="relative aspect-[4/5] w-full shrink-0 overflow-hidden bg-black">
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img
+              <Image
                 src={p.image}
-                alt={p.title}
-                loading="lazy"
-                className="h-full w-full object-cover transition-transform duration-500 [@media(hover:hover)]:group-hover:scale-105"
+                alt={`${p.title}, AI prompt result by Ahmed Raza (irazaahmed)`}
+                fill
+                sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                className="object-cover transition-transform duration-500 [@media(hover:hover)]:group-hover:scale-105"
               />
               <span className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/55 via-transparent to-transparent opacity-0 transition-opacity duration-300 [@media(hover:hover)]:group-hover:opacity-100" />
             </div>

@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { FaWhatsapp, FaEnvelope, FaLinkedinIn, FaGithub } from "react-icons/fa";
+import { FaXTwitter } from "react-icons/fa6";
 import { contacts } from "@/data/portfolio";
 
 const iconMap = {
@@ -7,6 +8,7 @@ const iconMap = {
   email: FaEnvelope,
   linkedin: FaLinkedinIn,
   github: FaGithub,
+  x: FaXTwitter,
 } as const;
 
 const footerLinks = [

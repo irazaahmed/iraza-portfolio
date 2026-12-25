@@ -107,7 +107,13 @@ export default async function BlogPostPage({ params, searchParams }: Props) {
     datePublished: post.date,
     dateModified: post.date,
     keywords: post.tags.join(", "),
-    author: { "@type": "Person", name: "Ahmed Raza", url: siteUrl },
+    author: {
+      "@type": "Person",
+      "@id": `${siteUrl}/#person`,
+      name: "Ahmed Raza",
+      alternateName: "irazaahmed",
+      url: siteUrl,
+    },
     mainEntityOfPage: { "@type": "WebPage", "@id": `${siteUrl}${pathFor(slug, post.lang)}` },
   };
 

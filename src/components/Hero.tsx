@@ -4,8 +4,10 @@ import { useEffect, useState } from "react";
 import { motion } from "framer-motion";
 import { ArrowDown, Download } from "lucide-react";
 import { profile } from "@/data/portfolio";
+import dynamic from "next/dynamic";
 import IslamicPattern from "./IslamicPattern";
-import Hero3D from "./Hero3D";
+
+const Hero3D = dynamic(() => import("./Hero3D"), { ssr: false });
 import Magnetic from "./Magnetic";
 
 const NAME = "AHMED RAZA";
@@ -95,11 +97,15 @@ export default function Hero() {
           ))}
         </h1>
 
+        <p className="mt-4 text-sm font-medium uppercase tracking-[0.25em] text-muted">
+          Ahmed Raza (irazaahmed), AI &amp; SEO Expert
+        </p>
+
         <motion.div
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ duration: 0.6, delay: 0.4 }}
-          className="mt-6 flex h-9 items-center justify-center text-xl font-medium text-copper sm:text-2xl"
+          className="mt-4 flex h-9 items-center justify-center text-xl font-medium text-copper sm:text-2xl"
         >
           <span>{typed}</span>
           <span className="caret-blink ml-1 inline-block h-6 w-0.5 bg-copper sm:h-7" />

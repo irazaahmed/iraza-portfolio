@@ -6,9 +6,12 @@ import { certifications, contacts, profile, siteUrl } from "@/data/portfolio";
  * as a clear, well-described entity. Includes Person, WebSite and ProfilePage.
  */
 export default function JsonLd() {
-  const sameAs = contacts
-    .filter((c) => c.icon === "linkedin" || c.icon === "github")
-    .map((c) => c.href);
+  const sameAs = [
+    ...contacts
+      .filter((c) => c.icon === "linkedin" || c.icon === "github" || c.icon === "x")
+      .map((c) => c.href),
+    "https://www.cybrumsolutions.dev",
+  ];
 
   const personId = `${siteUrl}/#person`;
 
@@ -16,14 +19,16 @@ export default function JsonLd() {
     "@type": "Person",
     "@id": personId,
     name: profile.name,
-    alternateName: ["Hafiz Ahmed Raza", "Ahmed Raza AI"],
+    alternateName: ["irazaahmed", "Hafiz Ahmed Raza", "Ahmed Raza AI"],
     url: siteUrl,
     image: `${siteUrl}${profile.photo}`,
     jobTitle: [
+      "AI & SEO Expert",
       "Agentic AI Developer",
-      "Team Lead Translation",
+      "SEO & Local SEO Specialist",
       "Islamic Scholar",
-      "Full Stack Developer",
+      "Team Lead Translation",
+      "Founder & CEO, Cybrum Solutions",
     ],
     description: profile.summary,
     email: contacts.find((c) => c.icon === "email")?.value,
@@ -46,6 +51,13 @@ export default function JsonLd() {
       "Generative AI",
       "AI Automation",
       "WhatsApp Chatbots",
+      "Search Engine Optimization (SEO)",
+      "Local SEO",
+      "Answer Engine Optimization (AEO)",
+      "Generative Engine Optimization (GEO)",
+      "Technical SEO",
+      "Keyword Research",
+      "Structured Data",
       "Full-Stack Web Development",
       "Next.js",
       "Python",
@@ -70,6 +82,11 @@ export default function JsonLd() {
         "@type": "Occupation",
         name: "Islamic Scholar",
       },
+      {
+        "@type": "Occupation",
+        name: "SEO & Local SEO Specialist",
+        occupationalCategory: "13-1161.00 Market Research Analysts and Marketing Specialists",
+      },
     ],
     worksFor: [
       {
@@ -79,8 +96,12 @@ export default function JsonLd() {
       },
       {
         "@type": "Organization",
+        "@id": "https://www.cybrumsolutions.dev/#organization",
         name: "Cybrum Solutions",
-        description: "AI solutions and automation studio founded by Ahmed Raza.",
+        url: "https://www.cybrumsolutions.dev",
+        description:
+          "AI agents, automation, chatbots, SEO, and web systems company founded by Ahmed Raza (irazaahmed).",
+        founder: { "@id": personId },
       },
     ],
     alumniOf: [
@@ -98,9 +119,10 @@ export default function JsonLd() {
     "@type": "WebSite",
     "@id": `${siteUrl}/#website`,
     url: siteUrl,
-    name: "Ahmed Raza - Agentic AI Developer",
+    name: "Ahmed Raza (irazaahmed)",
+    alternateName: "irazaahmed",
     description:
-      "Portfolio of Ahmed Raza, an Islamic Scholar and Agentic AI Developer bridging authentic Islamic knowledge with cutting-edge AI technology.",
+      "Official website of Ahmed Raza (irazaahmed), AI & SEO expert, Islamic Scholar, Agentic AI Developer, and SEO & Local SEO specialist based in Karachi, Pakistan.",
     publisher: { "@id": personId },
     inLanguage: "en",
   };
@@ -109,7 +131,7 @@ export default function JsonLd() {
     "@type": "ProfilePage",
     "@id": `${siteUrl}/#profilepage`,
     url: siteUrl,
-    name: "Ahmed Raza - Agentic AI Developer & Islamic Scholar",
+    name: "Ahmed Raza, AI & SEO Expert (irazaahmed)",
     isPartOf: { "@id": `${siteUrl}/#website` },
     about: { "@id": personId },
     mainEntity: { "@id": personId },

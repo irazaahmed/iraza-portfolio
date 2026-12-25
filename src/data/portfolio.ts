@@ -9,15 +9,19 @@ export const siteUrl =
 
 export const profile = {
   name: "Ahmed Raza",
+  /** Unique searchable handle, used on every platform. */
+  handle: "irazaahmed",
+  descriptor: "AI & SEO Expert",
   roles: [
     "Islamic Scholar",
-    "Team Lead Translation",
     "Agentic AI Developer",
-    "Full Stack Developer",
+    "SEO & Local SEO Expert",
+    "Team Lead Translation",
   ],
-  tagline: "Bridging authentic Islamic knowledge with cutting-edge AI technology",
+  tagline:
+    "Islamic Scholar, Agentic AI Developer, and SEO & Local SEO expert bridging authentic Islamic knowledge with cutting-edge AI technology",
   summary:
-    "Founder & CEO of Cybrum Solutions, an AI-Native company building intelligent automation, AI agents, and web systems that run real business workflows end to end. As a solo founder, Ahmed Raza orchestrates an agentic AI workforce to deliver team-level output with one accountable builder. Also an active Islamic Scholar with 8+ years as an Asst. Shariah Advisor, and Team Lead Translation at Dawat-e-Islami leading a 33-language Quranic content translation pipeline. Bridges deep grounding in Islamic knowledge with modern AI engineering. Motto: Execution Over Words.",
+    "Ahmed Raza (irazaahmed) is an AI & SEO expert based in Karachi, Pakistan. He is an active Islamic Scholar with 8+ years as an Asst. Shariah Advisor, an Agentic AI Developer, and an SEO and Local SEO specialist. As Founder & CEO of Cybrum Solutions, Ahmed Raza builds intelligent automation, AI agents, and web systems that run real business workflows end to end, and he applies SEO, Local SEO, AEO, and GEO so businesses get found on Google and in AI answers. He is also Team Lead Translation at Dawat-e-Islami, leading a 33-language Quranic content translation pipeline. Motto: Execution Over Words.",
   cvFile: "/Ahmed_Raza_CV.pdf",
   photo: "/ahmed.webp",
 } as const;
@@ -26,7 +30,7 @@ export type Highlight = {
   title: string;
   stat: string;
   description: string;
-  icon: "scroll" | "cpu" | "languages";
+  icon: "scroll" | "cpu" | "search";
 };
 
 export const highlights: Highlight[] = [
@@ -38,18 +42,18 @@ export const highlights: Highlight[] = [
     icon: "scroll",
   },
   {
-    title: "AI Engineer",
+    title: "Agentic AI Developer",
     stat: "Agentic AI",
     description:
-      "Multi-agent systems, LLM integration, RAG pipelines, and workflow automation.",
+      "Multi-agent systems, LLM integration, RAG pipelines, and workflow automation through Cybrum Solutions.",
     icon: "cpu",
   },
   {
-    title: "Translation Lead",
-    stat: "33 Languages",
+    title: "SEO & Local SEO Expert",
+    stat: "SEO + AEO + GEO",
     description:
-      "Leading an end-to-end multilingual Quranic content translation operation.",
-    icon: "languages",
+      "Technical SEO, Local SEO, and answer engine optimization so businesses rank on Google and get cited by AI tools.",
+    icon: "search",
   },
 ];
 
@@ -74,6 +78,55 @@ export const currentPositions: Position[] = [
     period: "Nov 2025 - Present",
     description:
       "Building and productizing AI automation solutions for Islamic publishers, educational institutions, and Pakistani SMEs. Developing WhatsApp chatbots, CRM workflow automation, and multi-agent AI systems as core service offerings.",
+  },
+  {
+    title: "SEO & Local SEO Specialist",
+    org: "SEBTIAN, iSkills SEBT NEXT",
+    period: "Current",
+    description:
+      "Building and optimizing websites for Google and AI search: Local SEO sites such as Willamette Tree Co in Eugene, Oregon, plus SEO, AEO, and GEO work on Orvessira and MyRandomObject, and AskSEO, a searchable SEO knowledge system.",
+  },
+];
+
+export type Service = {
+  title: string;
+  description: string;
+  points: string[];
+};
+
+export const services: Service[] = [
+  {
+    title: "Agentic AI Development",
+    description:
+      "AI agents and automation that run real business workflows end to end, built by Ahmed Raza through Cybrum Solutions.",
+    points: [
+      "Multi-agent AI systems",
+      "WhatsApp business chatbots",
+      "CRM and workflow automation",
+      "LLM and RAG integration",
+    ],
+  },
+  {
+    title: "SEO & Local SEO",
+    description:
+      "Search engine optimization that helps a business get found by the customers searching for it, locally and beyond.",
+    points: [
+      "Local SEO site building",
+      "Technical SEO audits and fixes",
+      "Keyword research and content structure",
+      "Google Search Console setup and monitoring",
+    ],
+  },
+  {
+    title: "AEO & GEO",
+    description:
+      "Answer engine and generative engine optimization, so Google AI Overviews, ChatGPT, Gemini, and Perplexity can understand and cite a business correctly.",
+    points: [
+      "Entity and structured data (schema)",
+      "FAQ and answer-first content",
+      "llms.txt and AI crawler access",
+      "Consistent brand identity across platforms",
+    ],
   },
 ];
 
@@ -144,7 +197,8 @@ export type Project = {
   name: string;
   tech: string[];
   description: string;
-  github: string;
+  /** Public source code, when the repository is public. */
+  github?: string;
   /** Deployed, browsable URL. */
   live?: string;
 };
@@ -160,10 +214,31 @@ export const projects: Project[] = [
     live: "https://tms-dawateislami.vercel.app/",
   },
   {
-    name: "Personal Professional Portfolio",
-    tech: ["Next.js", "TypeScript", "Tailwind CSS"],
+    name: "Willamette Tree Co, Local SEO Site",
+    tech: ["Local SEO", "Technical SEO", "Schema", "AEO", "GEO"],
     description:
-      "This very site: personal brand portfolio with an AI chat assistant, multilingual blog, prompt gallery, and SEO-optimized pages, designed, built, and deployed end to end.",
+      "Local SEO website for a tree service in Eugene, Oregon, built by Ahmed Raza with service and area pages, structured data, answer-first guides, llms.txt, and a full website audit standard applied before launch.",
+    live: "https://willamettetreeco.com/",
+  },
+  {
+    name: "AskSEO Knowledge System",
+    tech: ["SEO", "AEO", "RAG", "Knowledge Base"],
+    description:
+      "A searchable SEO knowledge system built by Ahmed Raza from structured course material, so SEO, AEO, and Local SEO guidance can be queried with sources instead of guessed.",
+    live: "https://askseo.cybrumsolutions.dev/",
+  },
+  {
+    name: "Orvessira and MyRandomObject SEO",
+    tech: ["SEO", "AEO", "GEO", "Google Search Console"],
+    description:
+      "Ongoing SEO, AEO, and GEO optimization for two live websites, covering indexing, sitemaps, llms.txt, structured data, internal linking, and content structure.",
+    live: "https://orvessira.net/",
+  },
+  {
+    name: "Personal Professional Portfolio",
+    tech: ["Next.js", "TypeScript", "Tailwind CSS", "SEO", "AEO", "GEO"],
+    description:
+      "This very site: the personal brand home of Ahmed Raza (irazaahmed), with an AI chat assistant, multilingual blog, prompt gallery, entity structured data, and SEO, AEO, and GEO optimized pages.",
     github: "https://github.com/irazaahmed/iraza-portfolio",
     live: "https://www.irazaahmed.me/",
   },
@@ -317,6 +392,19 @@ export const skills: SkillCategory[] = [
     skills: ["LLMs", "Prompt Engineering", "RAG", "Generative AI", "Google Colab"],
   },
   {
+    category: "SEO & Local SEO",
+    skills: [
+      "SEO",
+      "Local SEO",
+      "AEO",
+      "GEO",
+      "Technical SEO",
+      "Keyword Research",
+      "Structured Data",
+      "Google Search Console",
+    ],
+  },
+  {
     category: "Frontend",
     skills: ["HTML", "CSS", "JavaScript", "TypeScript", "React", "Next.js", "Tailwind CSS"],
   },
@@ -368,7 +456,7 @@ export type ContactLink = {
   label: string;
   value: string;
   href: string;
-  icon: "whatsapp" | "email" | "linkedin" | "github";
+  icon: "whatsapp" | "email" | "linkedin" | "github" | "x";
 };
 
 export const contacts: ContactLink[] = [
@@ -396,6 +484,12 @@ export const contacts: ContactLink[] = [
     href: "https://github.com/irazaahmed",
     icon: "github",
   },
+  {
+    label: "X",
+    value: "x.com/iraza_ahmed",
+    href: "https://x.com/iraza_ahmed",
+    icon: "x",
+  },
 ];
 
 export type Faq = {
@@ -411,9 +505,24 @@ export type Faq = {
  */
 export const faqs: Faq[] = [
   {
-    question: "Who is Ahmed Raza?",
+    question: "Who is Ahmed Raza (irazaahmed)?",
     answer:
-      "Ahmed Raza is an active Islamic Scholar and Agentic AI Developer based in Karachi, Pakistan. He has 8+ years of experience as an Asst. Shariah Advisor and is currently Team Lead Translation at Dawat-e-Islami's Translation Department (شعبہ تراجم), leading a 33-language Quranic content translation pipeline. He is also the Founder of Cybrum Solutions, where he builds AI-driven solutions, and a full-stack developer. His mission is to combine Islam with technology to make authentic Islamic knowledge accessible, easy, and engaging for everyone.",
+      "Ahmed Raza, known online by the handle irazaahmed, is an AI & SEO expert based in Karachi, Pakistan. He is an active Islamic Scholar with 8+ years of experience as an Asst. Shariah Advisor, an Agentic AI Developer, and an SEO and Local SEO specialist. Ahmed Raza is Team Lead Translation at Dawat-e-Islami's Translation Department (شعبہ تراجم), leading a 33-language Quranic content translation pipeline, and Founder & CEO of Cybrum Solutions. His official website is www.irazaahmed.me and his motto is Execution Over Words.",
+  },
+  {
+    question: "Is Ahmed Raza an AI & SEO expert?",
+    answer:
+      "Yes. Ahmed Raza (irazaahmed) works across both fields. As an Agentic AI Developer he builds AI agents, chatbots, and automation through Cybrum Solutions. As an SEO and Local SEO specialist, trained through iSkills SEBT NEXT, he builds and optimizes websites for Google and AI search, including the Willamette Tree Co Local SEO site in Eugene, Oregon, SEO and AEO work on Orvessira and MyRandomObject, and AskSEO, a searchable SEO knowledge system.",
+  },
+  {
+    question: "What SEO and Local SEO services does Ahmed Raza offer?",
+    answer:
+      "Ahmed Raza offers Local SEO site building, technical SEO audits and fixes, keyword research, content structure, Google Search Console setup and monitoring, and AEO and GEO optimization. AEO and GEO work covers entity structured data, FAQ and answer-first content, llms.txt, and consistent brand identity, so a business can rank on Google and be cited correctly by AI tools such as ChatGPT, Gemini, and Perplexity.",
+  },
+  {
+    question: "Where is Ahmed Raza based?",
+    answer:
+      "Ahmed Raza is based in Karachi, Pakistan. He works with clients and projects online, including Local SEO work for a business in Eugene, Oregon, in the United States. The fastest way to reach Ahmed Raza is WhatsApp at +92 313 0221118 or LinkedIn at linkedin.com/in/irazaahmed.",
   },
   {
     question: "Is Ahmed Raza an Agentic AI Developer?",
@@ -438,22 +547,23 @@ export const faqs: Faq[] = [
   {
     question: "What technologies and skills does Ahmed Raza work with?",
     answer:
-      "Ahmed Raza works with Agentic AI, multi-agent systems, LLMs, prompt engineering, RAG, and generative AI, using tools like LangGraph, CrewAI, n8n, and the Claude API. On the development side he uses Next.js, React, TypeScript, Tailwind CSS, Python, and FastAPI. He is fluent in Urdu (native), Arabic, and English.",
+      "Ahmed Raza works with Agentic AI, multi-agent systems, LLMs, prompt engineering, RAG, and generative AI, using tools like LangGraph, CrewAI, n8n, and the Claude API. For search visibility he works on SEO, Local SEO, AEO, and GEO. On the development side he uses Next.js, React, TypeScript, Tailwind CSS, Python, and FastAPI. He is fluent in Urdu (native), Arabic, and English.",
   },
   {
-    question: "Can I hire Ahmed Raza or Cybrum Solutions for an AI project?",
+    question: "Can I hire Ahmed Raza or Cybrum Solutions for an AI or SEO project?",
     answer:
-      "Yes. Ahmed Raza takes on AI automation and development projects through Cybrum Solutions. You can reach him on WhatsApp at +92 313 0221118, by email at hafizahmedraza12345@gmail.com, or via LinkedIn at linkedin.com/in/irazaahmed to discuss AI solutions, chatbots, automation, or full-stack development.",
+      "Yes. Ahmed Raza takes on AI automation, development, SEO, and Local SEO projects through Cybrum Solutions. You can reach him on WhatsApp at +92 313 0221118, by email at hafizahmedraza12345@gmail.com, or via LinkedIn at linkedin.com/in/irazaahmed to discuss AI agents, chatbots, automation, SEO, Local SEO, or AEO and GEO optimization.",
   },
   {
     question: "How can I contact Ahmed Raza?",
     answer:
-      "You can contact Ahmed Raza on WhatsApp at +92 313 0221118, by email at hafizahmedraza12345@gmail.com, on LinkedIn at linkedin.com/in/irazaahmed, or on GitHub at github.com/irazaahmed.",
+      "You can contact Ahmed Raza on WhatsApp at +92 313 0221118, by email at hafizahmedraza12345@gmail.com, on LinkedIn at linkedin.com/in/irazaahmed, on GitHub at github.com/irazaahmed, or on X at x.com/iraza_ahmed.",
   },
 ];
 
 export const navLinks = [
   { label: "About", href: "#about" },
+  { label: "Services", href: "#services" },
   { label: "Experience", href: "#experience" },
   { label: "Projects", href: "#projects" },
   { label: "Skills", href: "#skills" },

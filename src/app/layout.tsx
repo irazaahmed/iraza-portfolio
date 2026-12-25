@@ -18,12 +18,14 @@ const nastaliq = Noto_Nastaliq_Urdu({
   variable: "--font-nastaliq",
   subsets: ["arabic"],
   display: "swap",
-  weight: ["400", "500", "600", "700"],
+  weight: ["400", "700"],
+  // Only Urdu blog pages need this font, so do not preload it site-wide.
+  preload: false,
 });
 
-const title = "Ahmed Raza - Agentic AI Developer";
+const title = "Ahmed Raza, AI & SEO Expert (irazaahmed) | Islamic Scholar";
 const description =
-  "Portfolio of Ahmed Raza - bridging authentic Islamic knowledge with cutting-edge AI technology. Team Lead Translation at Dawat-e-Islami, Founder of Cybrum Solutions, full-stack developer.";
+  "Ahmed Raza (irazaahmed) is an AI & SEO expert in Karachi, Pakistan: Islamic Scholar, Agentic AI Developer, and SEO & Local SEO specialist. Founder of Cybrum Solutions and Team Lead Translation at Dawat-e-Islami.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -31,14 +33,34 @@ export const metadata: Metadata = {
   description,
   keywords: [
     "Ahmed Raza",
+    "irazaahmed",
+    "Ahmed Raza AI & SEO expert",
+    "Ahmed Raza AI",
+    "Ahmed Raza SEO expert",
+    "Ahmed Raza Local SEO",
     "Islamic Scholar",
     "Agentic AI Developer",
-    "Full Stack Developer",
-    "Translation Lead",
-    "Agentic AI",
-    "Next.js",
+    "SEO expert",
+    "Local SEO",
+    "AEO",
+    "GEO",
+    "Cybrum Solutions",
   ],
-  authors: [{ name: "Ahmed Raza" }],
+  authors: [{ name: "Ahmed Raza", url: siteUrl }],
+  creator: "Ahmed Raza",
+  publisher: "Ahmed Raza",
+  category: "Technology",
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
+    },
+  },
   alternates: { canonical: "/" },
   verification: {
     google: "dB_ZqeUfYuOAQBFR8qYgWp43mN9teYMPgUkdUBXmNQI",
@@ -50,7 +72,7 @@ export const metadata: Metadata = {
     title,
     description,
     url: siteUrl,
-    siteName: "Ahmed Raza",
+    siteName: "Ahmed Raza (irazaahmed)",
     type: "website",
     locale: "en_US",
   },
@@ -58,6 +80,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title,
     description,
+    creator: "@iraza_ahmed",
   },
 };
 

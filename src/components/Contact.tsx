@@ -1,4 +1,5 @@
 import { FaWhatsapp, FaEnvelope, FaLinkedinIn, FaGithub } from "react-icons/fa";
+import { FaXTwitter } from "react-icons/fa6";
 import { contacts } from "@/data/portfolio";
 import Reveal from "./Reveal";
 import SectionHeading from "./SectionHeading";
@@ -8,6 +9,7 @@ const iconMap = {
   email: FaEnvelope,
   linkedin: FaLinkedinIn,
   github: FaGithub,
+  x: FaXTwitter,
 } as const;
 
 export default function Contact() {
@@ -19,8 +21,8 @@ export default function Contact() {
 
       <Reveal>
         <p className="mx-auto -mt-6 mb-10 max-w-xl text-muted">
-          Open to collaborations in AI engineering, Islamic content technology, and
-          full-stack projects. Reach out through any channel below.
+          Open to Agentic AI, SEO, Local SEO, and Islamic content technology
+          projects. Reach out through any channel below.
         </p>
       </Reveal>
 
